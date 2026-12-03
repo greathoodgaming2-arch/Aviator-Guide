@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviator Training Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="top-bar">
+            <span>AVIATOR TRAINING GUIDE</span>
+            <div class="wallet-box">
+                <span id="balance-display">Balance: ₹50000.00</span>
+                <button id="resetBalanceBtn">Reset Balance</button>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div class="controls">
+            <input type="number" id="betInput" value="50" min="1">
+            <button id="placeBetBtn">Place Bet</button>
+            <button id="cashOutBtn" disabled>Cash Out</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
